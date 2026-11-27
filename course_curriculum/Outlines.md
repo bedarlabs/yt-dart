@@ -1,5 +1,7 @@
 1. Setup, `main()`, Hello World & Comments
 
+    * Introduction to dart programming language
+
     * Dart SDK & VS Code setup (or DartPad quick start)
 
     * Entry point: `void main()` and statement semicolons `;`
